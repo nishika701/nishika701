@@ -1,4 +1,4 @@
-# Hi there, I’m Rachel Nishika! 
+# Hi there, I’m Rachel! 
 
  **CS Student | Aspiring Backend Developer | She/Her**
 
