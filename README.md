@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Rachel Nishika
+# Hi there! 👋 I'm Rachel 
 
 ### Aspiring Full-Stack Developer | Java • Spring Boot • React
 
@@ -7,12 +7,12 @@ I'm a Computer Science undergraduate passionate about building practical applica
 
 Currently focused on **Java backend development with Spring Boot**, while expanding my frontend skills with **React** to build complete web applications.
 
-- 🎓 Computer Science Engineering undergraduate (2024–2028)
-- 💻 Building backend applications using Java and Spring Boot
-- 🌱 Learning React, JavaScript and full-stack development
-- 🧠 Practicing Data Structures & Algorithms using Java
-- ⚙️ Interested in backend engineering, databases and system design
-- 🚀 Always learning, building and improving.
+-  Computer Science Engineering undergraduate (2024–2028)
+-  Building backend applications using Java and Spring Boot
+-  Learning React, JavaScript and full-stack development
+-  Practicing Data Structures & Algorithms using Java
+-  Interested in backend engineering, databases and system design
+-  Always learning, building and improving.
 
 ---
 
@@ -60,17 +60,9 @@ An expense-tracking application with a Spring Boot backend, PostgreSQL, JWT auth
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nishika701&show_icons=true&theme=transparent&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nishika701&layout=compact&theme=transparent&hide_border=true)
-
----
-
 ## 🔗 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/rachel-nishika-b8114034a/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/p-rachel-nishika/)
 - 💻 [GitHub](https://github.com/nishika701)
 - 🧩 [LeetCode](https://leetcode.com/u/Rachel_Nishika/)
 
