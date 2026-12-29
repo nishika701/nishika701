@@ -1,5 +1,5 @@
 
-# Hi there! 👋 I'm Rachel 
+# Hi, I'm Rachel 
 
 ### Aspiring Full-Stack Developer | Java • Spring Boot • React
 
@@ -62,9 +62,8 @@ An expense-tracking application with a Spring Boot backend, PostgreSQL, JWT auth
 
 ## 🔗 Let's Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/p-rachel-nishika/)
-- 💻 [GitHub](https://github.com/nishika701)
-- 🧩 [LeetCode](https://leetcode.com/u/Rachel_Nishika/)
+-  [LinkedIn](https://www.linkedin.com/in/p-rachel-nishika/)
+-  [LeetCode](https://leetcode.com/u/Rachel_Nishika/)
 
 ---
 
